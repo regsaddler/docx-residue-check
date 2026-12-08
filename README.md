@@ -92,6 +92,10 @@ XML parts over 8 MiB, or more than 32 MiB of inspected XML. These are resource
 ceilings, not a malware sandbox. This remains a local review helper
 for documents you choose to inspect, not a hardened upload-processing service.
 
+---
+
+[Difference Theory](https://differencetheory.com/) · [Boundary Snapshot 01](https://differencetheory.com/boundary-snapshot-01/)
+
 ## Tests
 
 ```sh

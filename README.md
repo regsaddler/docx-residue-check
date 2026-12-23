@@ -1,5 +1,7 @@
 # DOCX residue check
 
+![Before you share, check the file. Local inspection leaves the document intact.](assets/readme-header.svg)
+
 Find listed review residue in a local Word document before sharing it: comments,
 tracked changes, hidden-text settings and metadata that needs a second look.
 

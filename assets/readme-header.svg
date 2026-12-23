@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="344" viewBox="0 0 1280 344" role="img" aria-labelledby="title desc">
+<title id="title">BEFORE YOU SHARE. CHECK THE FILE.</title>
+<desc id="desc">Local inspection. The document stays intact. Decorative geometric illustration; no measured results are depicted.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b9d3e3" stroke-opacity=".045"/></pattern></defs>
+<rect x="1" y="1" width="1278" height="342" rx="16" fill="#0b141e" stroke="#304252"/>
+<rect x="2" y="2" width="1276" height="340" rx="15" fill="url(#grid)"/>
+<path d="M52 48h30" stroke="#b7dbff" stroke-width="3"/>
+<text x="96" y="53" fill="#b7dbff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2">PUBLIC TOOL / DOCX-RESIDUE-CHECK</text>
+<text x="50" y="139" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.8">BEFORE YOU SHARE.</text>
+<text x="50" y="203" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.8">CHECK THE FILE.</text>
+<text x="53" y="254" fill="#acbdcd" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" letter-spacing="0">Local inspection. The document stays intact.</text>
+<path d="M53 292h650" stroke="#304252"/>
+<text x="53" y="316" fill="#8196aa" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" letter-spacing="2">SOURCE / METHOD / LIMITS</text>
+<path d="M745 64v217" fill="none" stroke="#304252" stroke-width="2" /><path d="M893 61H1024L1073 110V283H893ZM1024 61V110H1073" fill="none" stroke="#b7dbff" stroke-width="3" /><path d="M919 132h118" fill="none" stroke="#b7dbe8" stroke-width="3" /><path d="M919 158h118" fill="none" stroke="#b7dbe8" stroke-width="3" /><path d="M919 184h118" fill="none" stroke="#f6c270" stroke-width="8" /><path d="M919 210h118" fill="none" stroke="#b7dbe8" stroke-width="3" /><path d="M919 236h118" fill="none" stroke="#b7dbe8" stroke-width="3" /><rect x="995" y="162" width="169" height="46" rx="9" stroke="#f6c270" stroke-width="2" fill="#0d1e26"/><text x="1079" y="193" fill="#f6c270" font-family="monospace" font-size="22" text-anchor="middle" >COMMENT</text></svg>
